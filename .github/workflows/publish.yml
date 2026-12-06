@@ -9,7 +9,7 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    if: ${{ github.repository == 'getfider/fider' && github.event.workflow_run.conclusion == 'success' }}
     steps:
       - name: Dump GitHub context
         run: echo "$GITHUB_CONTEXT"

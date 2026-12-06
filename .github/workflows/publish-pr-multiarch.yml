@@ -10,6 +10,7 @@ on:
 
 jobs:
   publish-pr-multiarch:
+    if: github.repository == 'getfider/fider'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
